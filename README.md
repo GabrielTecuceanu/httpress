@@ -306,6 +306,8 @@ The `examples/` directory contains:
 - [spike_ramping.rs](examples/spike_ramping.rs) - spike rate using `rate_fn`
 - [hooks_metrics.rs](examples/hooks_metrics.rs) - custom metrics collection using hooks
 - [hooks_retry.rs](examples/hooks_retry.rs) - retrying using hooks
+- [hooks_circuit_breaker.rs](examples/hooks_circuit_breaker.rs) - circuit breaker using hooks and shared atomic state
+- [hooks_logger.rs](examples/hooks_logger.rs) - per-request JSON logging using hooks
 - [test_server.rs](examples/test_server.rs) - local axum test server used by the other examples
 
 Run examples with:
